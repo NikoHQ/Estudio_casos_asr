@@ -1,0 +1,5 @@
+NAME                       ID              SIZE      MODIFIED       
+llama3:8b-instruct-q8_0    1b8e49cece7f    8.5 GB    31 minutes ago    
+llama3:8b-instruct-q4_0    365c0bd3c000    4.7 GB    39 minutes ago    
+gemma3:12b                 f4031aab637d    8.1 GB    7 days ago        
+llama3.1:latest            46e0c10c039e    4.9 GB    4 weeks ago       

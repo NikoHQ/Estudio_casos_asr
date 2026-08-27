@@ -1,0 +1,1 @@
+Linux cachyosnaiko 7.1.8-1-cachyos #1 SMP PREEMPT_DYNAMIC Tue, 11 Aug 2026 09:10:42 +0000 x86_64 GNU/Linux

@@ -1,0 +1,36 @@
+archivo     WER       CER       RTF       
+------------------------------------------
+test1.wav   0.138     0.06      0.111     
+  ref: Good morning, doctor. I came in today because I've been experiencing a severe, throbbing headache for the past three days, and it just won't go away with normal painkillers.
+  hyp: Good morning doctor. I came in today because I've been experiencing a severe, throbbing headache for the past 3 days. And it just go on to go away with normal painkillers.
+test2.wav   0.065     0.02      0.105     
+  ref: My son woke up in the middle of the night crying uncontrollably. He has a high fever, is pulling at his right ear, and refuses to drink any water or milk.
+  hyp: My son woke up in the middle of the night, crying uncontrollably. He has a hike fever, is pulling at his right ear and refuses to drink any water on milk.
+test3.wav   0.067     0.04      0.087     
+  ref: I accidentally ate something with peanuts about twenty minutes ago. My throat is starting to swell, I am having trouble swallowing, and I feel incredibly itchy all over my arms.
+  hyp: I accidentally ate something with peanuts about 20 minutes ago. My throat is starting to swell. I am having trouble swallowing, and I feel incredible itchy all over my arms.
+test4.wav   0.0       0.0       0.104     
+  ref: While I was walking up the stairs to my apartment, I suddenly felt a crushing pressure in the center of my chest, and the pain radiated down my left arm.
+  hyp: While I was walking up the stairs to my apartment, I suddenly felt a crushing pressure in the center of my chest and the pain radiated down my left arm.
+test5.wav   0.033     0.012     0.085     
+  ref: My grandmother just slurred her words while we were having lunch. The right side of her face looks slightly droopy, and she says she cannot feel her right hand properly.
+  hyp: My grandmother just slurred her words while we were having lunch. The right side of her face looked slightly droopy, and she says she cannot feel her right hand properly.
+test6.wav   0.0       0.0       0.096     
+  ref: I am having a really hard time catching my breath, my heart is racing incredibly fast, my hands are shaking uncontrollably, and I feel an overwhelming sense of impending doom.
+  hyp: I am having a really hard time catching my breath. My heart is racing incredibly fast. My hands are shaking uncontrollably. And I feel an overwhelming sense of impending doom.
+test7.wav   0.067     0.035     0.085     
+  ref: I have type one diabetes and my blood sugar levels dropped dangerously low this morning. I am feeling extremely confused, sweating profusely, and my legs feel too weak to stand.
+  hyp: I have type 1 diabetes and my blood sugar levels drop dangerously low this morning. I am feeling extremely confused, sweating profusely and my legs feel too weak to stand.
+test8.wav   0.065     0.011     0.097     
+  ref: A chemical cleaning product splashed directly into my left eye while I was working. I rinsed it with water, but my vision is completely blurred and the burning sensation is unbearable.
+  hyp: A chemical cleaning product splashed directly into my left eye while I was working. I rinse it with water, put my vision is completely blurred, and the burning sensation is unbearable.
+test9.wav   0.033     0.053     0.078     
+  ref: For the last forty-eight hours, I have been dealing with severe stomach cramps, persistent vomiting, and terrible diarrhea. I feel completely dehydrated and haven't been able to keep fluids down.
+  hyp: For the last 48 hours I have been dealing with severe stomach cramps, persistent vomiting and terrible diarrhea. I feel completely dehydrated and haven't been able to keep fluids down.
+test10.wav  0.161     0.049     0.113     
+  ref: I got a small cut on my leg while hiking two days ago. Now the area is bright red, feels very hot to the touch, and is throbbing with constant pain.
+  hyp: I got a small curtain my leg while hiking two days ago. No, the area is bright red. Feels very hot to the touch and it's throwing with constant pain.
+------------------------------------------
+WER promedio: 0.063
+CER promedio: 0.028
+RTF promedio: 0.096

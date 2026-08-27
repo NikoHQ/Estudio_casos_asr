@@ -9,3 +9,7 @@ whisper.cpp/
 *.out
 *.toc
 *.synctex.gz
+
+# Material histórico y archivos temporales
+respaldo/
+.~lock.*
